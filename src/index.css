@@ -17,17 +17,17 @@ All colors MUST be HSL.
     --popover: 0 0% 100%;
     --popover-foreground: 216 33% 17%;
 
-    --primary: 216 33% 17%;
+    --primary: 45 92.5% 36.5%;
     --primary-foreground: 0 0% 100%;
 
-    --secondary: 216 19% 27%;
-    --secondary-foreground: 0 0% 100%;
+    --secondary: 210 92% 72%;
+    --secondary-foreground: 216 33% 17%;
 
     --muted: 220 14% 96%;
     --muted-foreground: 216 15% 52%;
 
-    --accent: 38 92% 50%;
-    --accent-foreground: 216 33% 17%;
+    --accent: 45 92.5% 36.5%;
+    --accent-foreground: 0 0% 100%;
 
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 0 0% 100%;
@@ -111,7 +111,12 @@ All colors MUST be HSL.
     @apply bg-background text-foreground font-body antialiased;
   }
 
-  h1, h2, h3, h4, h5, h6 {
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
     @apply font-display;
   }
 }
@@ -134,6 +139,7 @@ All colors MUST be HSL.
       opacity: 0;
       transform: translateY(20px);
     }
+
     to {
       opacity: 1;
       transform: translateY(0);

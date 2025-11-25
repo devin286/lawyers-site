@@ -1,30 +1,30 @@
 import { Card } from "@/components/ui/card";
 import attorney1 from "@/assets/attorney-1.jpg";
 import attorney2 from "@/assets/attorney-2.jpg";
-import attorney3 from "@/assets/attorney-3.jpg";
+
 
 const attorneys = [
   {
-    name: "Michael Reynolds",
-    title: "Senior Partner",
-    specialization: "Personal Injury & Medical Malpractice",
-    image: attorney1,
-    bio: "25+ years of trial experience with over $30M recovered for clients. Known for keeping clients informed throughout complex cases.",
+    name: "Dean Greer",
+    title: "Owner / Attorney",
+    specialization: "Bankruptcy, Disability & Personal Injury",
+    image: "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&q=80&w=400",
+    bio: "25+ years of experience helping clients find financial relief and secure disability benefits. The region's first Certified Consumer Bankruptcy Law Specialist.",
   },
   {
-    name: "Sarah Mitchell",
-    title: "Partner",
-    specialization: "Family Law & Estate Planning",
+    name: "David Nevada Darnell",
+    title: "Associate Attorney",
+    specialization: "Social Security Disability",
     image: attorney2,
-    bio: "Certified family law specialist with compassionate, results-driven approach. Returns all calls within 24 hours.",
+    bio: "Dedicated advocate for disability rights, helping clients navigate the complex SSDI and SSI application and appeals process.",
   },
   {
-    name: "Robert Harrison",
-    title: "Partner",
-    specialization: "Criminal Defense & Business Law",
-    image: attorney3,
-    bio: "Former prosecutor with 30 years defending clients' rights and freedoms. Honest case assessments and strategic communication.",
-  },
+    name: "Jeremy D. Jones",
+    title: "Associate Attorney / Bristol Office Manager",
+    specialization: "Consumer and Business Bankruptcy Law",
+    image: "https://images.unsplash.com/photo-1556157382-97eda2d62296?auto=format&fit=crop&q=80&w=400",
+    bio: "Jeremy joined the firm in 2013 and manages the Bristol office. He specializes in consumer and business bankruptcy law."
+  }
 ];
 
 export const AttorneyTeam = () => {
@@ -38,16 +38,16 @@ export const AttorneyTeam = () => {
           </p>
         </div>
 
-        <div className="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+        <div className="grid md:grid-cols-3 gap-8 max-w-4xl mx-auto">
           {attorneys.map((attorney, index) => (
-            <Card 
+            <Card
               key={index}
               className="overflow-hidden hover-lift border-border/50"
               style={{ animationDelay: `${index * 0.1}s` }}
             >
               <div className="aspect-square overflow-hidden">
-                <img 
-                  src={attorney.image} 
+                <img
+                  src={attorney.image}
                   alt={`${attorney.name} - ${attorney.title}`}
                   className="w-full h-full object-cover transition-transform duration-500 hover:scale-110"
                 />

@@ -1,4 +1,5 @@
 import { Helmet } from "react-helmet-async";
+import { CONTACT_INFO } from "@/constants/contact";
 
 interface OrganizationSchemaProps {
   type?: "organization" | "localBusiness" | "legalService" | "attorney";
@@ -8,35 +9,35 @@ interface OrganizationSchemaProps {
   areaServed?: string[];
 }
 
-export const OrganizationSchema = ({ 
+export const OrganizationSchema = ({
   type = "organization",
-  name = "Premier Legal Services",
-  description = "Experienced attorneys serving Johnson City, Bristol, and Kingsport, TN. Personal injury, bankruptcy, disability, and more.",
+  name = CONTACT_INFO.brandName,
+  description = `Experienced attorneys serving Kingsport, Bristol, and surrounding areas. Personal injury, bankruptcy, disability, and more.`,
   service,
-  areaServed = ["Johnson City, TN", "Bristol, TN", "Kingsport, TN"]
+  areaServed = ["Kingsport, TN", "Bristol, TN"]
 }: OrganizationSchemaProps) => {
   const baseSchema = {
     "@context": "https://schema.org",
     "@type": type === "organization" ? "LegalService" : type === "localBusiness" ? "Attorney" : "LegalService",
     "name": name,
     "description": description,
-    "url": "https://yourfirm.com",
-    "telephone": "+1-423-XXX-XXXX",
+    "url": "https://www.deangreer.com",
+    "telephone": CONTACT_INFO.phone,
     "priceRange": "$$",
     "address": {
       "@type": "PostalAddress",
-      "streetAddress": "123 Main Street",
-      "addressLocality": "Johnson City",
+      "streetAddress": CONTACT_INFO.locations.kingsport.address.split(',')[0],
+      "addressLocality": "Kingsport",
       "addressRegion": "TN",
-      "postalCode": "37601",
+      "postalCode": "37664",
       "addressCountry": "US"
     },
     "areaServed": areaServed.map(area => ({
       "@type": "City",
       "name": area
     })),
-    "openingHours": "Mo,Tu,We,Th,Fr 09:00-17:00",
-    "image": "https://yourfirm.com/logo.png"
+    "openingHours": "Mo,Tu,We,Th,Fr 08:00-17:00",
+    "image": "https://www.deangreer.com/logo.png"
   };
 
   if (service) {
@@ -111,11 +112,11 @@ interface ServiceSchemaProps {
   provider?: string;
 }
 
-export const ServiceSchema = ({ 
-  name, 
-  description, 
+export const ServiceSchema = ({
+  name,
+  description,
   serviceType,
-  provider = "Premier Legal Services" 
+  provider = CONTACT_INFO.brandName
 }: ServiceSchemaProps) => {
   const schema = {
     "@context": "https://schema.org",
@@ -129,15 +130,11 @@ export const ServiceSchema = ({
       "areaServed": [
         {
           "@type": "City",
-          "name": "Johnson City, TN"
+          "name": "Kingsport, TN"
         },
         {
           "@type": "City",
           "name": "Bristol, TN"
-        },
-        {
-          "@type": "City",
-          "name": "Kingsport, TN"
         }
       ]
     },

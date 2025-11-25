@@ -4,6 +4,7 @@ import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Card } from "@/components/ui/card";
 import { Phone, Mail, MapPin, Clock } from "lucide-react";
+import { CONTACT_INFO } from "@/constants/contact";
 import { supabase } from "@/integrations/supabase/client";
 import { useToast } from "@/hooks/use-toast";
 
@@ -73,49 +74,49 @@ export const ContactSection = () => {
                 <div className="grid md:grid-cols-2 gap-6">
                   <div>
                     <label className="block text-sm font-medium mb-2 text-foreground">First Name *</label>
-                    <Input 
-                      name="firstName" 
-                      placeholder="John" 
-                      required 
+                    <Input
+                      name="firstName"
+                      placeholder="John"
+                      required
                       className="h-12 rounded-lg"
                     />
                   </div>
                   <div>
                     <label className="block text-sm font-medium mb-2 text-foreground">Last Name *</label>
-                    <Input 
-                      name="lastName" 
-                      placeholder="Doe" 
-                      required 
+                    <Input
+                      name="lastName"
+                      placeholder="Doe"
+                      required
                       className="h-12 rounded-lg"
                     />
                   </div>
                 </div>
-                
+
                 <div>
                   <label className="block text-sm font-medium mb-2 text-foreground">Email *</label>
-                  <Input 
-                    name="email" 
-                    type="email" 
-                    placeholder="john.doe@example.com" 
-                    required 
+                  <Input
+                    name="email"
+                    type="email"
+                    placeholder="john.doe@example.com"
+                    required
                     className="h-12 rounded-lg"
                   />
                 </div>
-                
+
                 <div>
                   <label className="block text-sm font-medium mb-2 text-foreground">Phone Number *</label>
-                  <Input 
-                    name="phone" 
-                    type="tel" 
-                    placeholder="(423) 555-0123" 
-                    required 
+                  <Input
+                    name="phone"
+                    type="tel"
+                    placeholder={CONTACT_INFO.phone}
+                    required
                     className="h-12 rounded-lg"
                   />
                 </div>
-                
+
                 <div>
                   <label className="block text-sm font-medium mb-2 text-foreground">Tell Us About Your Case *</label>
-                  <Textarea 
+                  <Textarea
                     name="message"
                     placeholder="Share some details about your legal matter and how we can help you..."
                     className="min-h-40 rounded-lg resize-none"
@@ -123,16 +124,16 @@ export const ContactSection = () => {
                   />
                 </div>
 
-                <Button 
-                  type="submit" 
-                  size="lg" 
-                  variant="hero" 
-                  className="w-full h-14 text-lg rounded-lg" 
+                <Button
+                  type="submit"
+                  size="lg"
+                  variant="hero"
+                  className="w-full h-14 text-lg rounded-lg"
                   disabled={isSubmitting}
                 >
                   {isSubmitting ? "Sending..." : "Get Your Free Consultation"}
                 </Button>
-                
+
                 <p className="text-sm text-muted-foreground text-center">
                   By submitting, you agree to our Terms of Service and Privacy Policy
                 </p>
@@ -144,7 +145,7 @@ export const ContactSection = () => {
           <div className="lg:col-span-2 space-y-6">
             <div className="bg-gradient-to-br from-accent/10 to-primary/5 rounded-2xl p-8 border border-accent/20">
               <h3 className="text-2xl font-bold mb-6">Get In Touch</h3>
-              
+
               <div className="space-y-6">
                 <div className="flex items-start gap-4">
                   <div className="p-3 rounded-xl bg-background/80 shadow-sm">
@@ -152,8 +153,8 @@ export const ContactSection = () => {
                   </div>
                   <div>
                     <p className="text-sm text-muted-foreground mb-1">Call us now</p>
-                    <a href="tel:+14235550123" className="text-lg font-semibold text-foreground hover:text-accent transition-colors">
-                      (423) 555-0123
+                    <a href={`tel:${CONTACT_INFO.phone.replace(/\D/g, '')}`} className="text-lg font-semibold text-foreground hover:text-accent transition-colors">
+                      {CONTACT_INFO.phone}
                     </a>
                   </div>
                 </div>
@@ -164,8 +165,8 @@ export const ContactSection = () => {
                   </div>
                   <div>
                     <p className="text-sm text-muted-foreground mb-1">Email us</p>
-                    <a href="mailto:info@premierlaw.com" className="text-lg font-semibold text-foreground hover:text-accent transition-colors break-all">
-                      info@premierlaw.com
+                    <a href={`mailto:${CONTACT_INFO.email}`} className="text-lg font-semibold text-foreground hover:text-accent transition-colors break-all">
+                      {CONTACT_INFO.email}
                     </a>
                   </div>
                 </div>
@@ -177,8 +178,9 @@ export const ContactSection = () => {
                   <div>
                     <p className="text-sm text-muted-foreground mb-1">Visit us</p>
                     <address className="not-italic text-foreground/90">
-                      123 Main Street<br />
-                      Johnson City, TN 37601
+                      {CONTACT_INFO.locations.kingsport.address}<br />
+                      <br />
+                      {CONTACT_INFO.locations.bristol.address}
                     </address>
                   </div>
                 </div>

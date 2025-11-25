@@ -69,15 +69,15 @@ const faqCategories = [
         a: "Fees vary by case type. Personal injury cases are handled on contingency (no fee unless we win). Bankruptcy and SSDI cases have flat fees or hourly rates. We'll discuss all costs upfront during your consultation."
       },
       {
-        q: "Do you serve areas outside Johnson City?",
-        a: "Absolutely. We serve the entire Tri-Cities region including Johnson City, Bristol, Kingsport, and surrounding areas in Tennessee and Virginia."
+        q: "Do you serve areas outside Kingsport and Bristol?",
+        a: "Absolutely. We serve the entire Tri-Cities region including Kingsport, Bristol, and surrounding areas in Tennessee and Virginia."
       }
     ]
   }
 ];
 
 const FAQ = () => {
-  const allFAQs = faqCategories.flatMap(cat => 
+  const allFAQs = faqCategories.flatMap(cat =>
     cat.questions.map(q => ({ question: q.q, answer: q.a }))
   );
 

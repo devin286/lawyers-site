@@ -2,6 +2,7 @@ import { Navigation } from "@/components/Navigation";
 import { Footer } from "@/components/Footer";
 import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
+import { CONTACT_INFO } from "@/constants/contact";
 
 const WorkplaceInjuries = () => {
   return (
@@ -32,13 +33,13 @@ const WorkplaceInjuries = () => {
               <div>
                 <h2 className="text-4xl font-display font-bold mb-6">On-the-Job Injury Claims</h2>
                 <p className="text-lg text-muted-foreground leading-relaxed mb-4">
-                  Workplace injuries happen every day—from construction accidents and equipment malfunctions to repetitive stress 
-                  injuries and exposure to toxic substances. When you're hurt on the job, you may be entitled to workers' compensation 
+                  Workplace injuries happen every day—from construction accidents and equipment malfunctions to repetitive stress
+                  injuries and exposure to toxic substances. When you're hurt on the job, you may be entitled to workers' compensation
                   benefits or, in some cases, a personal injury lawsuit against third parties.
                 </p>
                 <p className="text-lg text-muted-foreground leading-relaxed">
-                  Our experienced workplace injury attorneys represent injured workers in Johnson City, Bristol, Kingsport, and 
-                  throughout Tennessee. We navigate the complex workers' compensation system and identify all potential sources 
+                  Our experienced workplace injury attorneys represent injured workers in Kingsport, Bristol, and
+                  throughout Tennessee. We navigate the complex workers' compensation system and identify all potential sources
                   of compensation for your injuries.
                 </p>
               </div>

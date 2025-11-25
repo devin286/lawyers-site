@@ -4,14 +4,15 @@ import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { Shield, FileText, CheckCircle2 } from "lucide-react";
 import { Link } from "react-router-dom";
+import { CONTACT_INFO } from "@/constants/contact";
 import { ServiceSchema, BreadcrumbSchema } from "@/components/SchemaMarkup";
 
 const Bankruptcy = () => {
   return (
     <div className="min-h-screen">
-      <ServiceSchema 
+      <ServiceSchema
         name="Bankruptcy Law Services"
-        description="Expert bankruptcy representation for Chapter 7 and Chapter 13 cases in Johnson City, Bristol, and Kingsport, TN."
+        description={`Expert bankruptcy representation for Chapter 7 and Chapter 13 cases in Kingsport, Bristol, and surrounding areas.`}
         serviceType="Bankruptcy Law"
       />
       <BreadcrumbSchema items={[
@@ -45,12 +46,12 @@ const Bankruptcy = () => {
             <div className="max-w-4xl mx-auto">
               <h2 className="text-4xl font-display font-bold mb-6">Get Relief from Overwhelming Debt</h2>
               <p className="text-lg text-muted-foreground leading-relaxed mb-6">
-                Bankruptcy isn't failure—it's a legal right designed to help honest people overcome financial hardship. 
-                Whether you're drowning in credit card debt, facing foreclosure, or dealing with medical bills, bankruptcy 
+                Bankruptcy isn't failure—it's a legal right designed to help honest people overcome financial hardship.
+                Whether you're drowning in credit card debt, facing foreclosure, or dealing with medical bills, bankruptcy
                 can provide the fresh start you need.
               </p>
               <p className="text-lg text-muted-foreground leading-relaxed">
-                Our experienced bankruptcy attorneys serve Johnson City, Bristol, Kingsport, and throughout the Tri-Cities. 
+                Our experienced bankruptcy attorneys serve Kingsport, Bristol, and throughout the Tri-Cities.
                 We'll help you understand your options, protect your assets, and navigate the process with confidence.
               </p>
             </div>
@@ -92,7 +93,7 @@ const Bankruptcy = () => {
                   </div>
                   <h3 className="text-2xl font-display font-semibold mb-4">Chapter 7 Bankruptcy</h3>
                   <p className="text-muted-foreground leading-relaxed mb-4">
-                    Eliminate most unsecured debts in 3-4 months. Often called "liquidation" bankruptcy, 
+                    Eliminate most unsecured debts in 3-4 months. Often called "liquidation" bankruptcy,
                     Chapter 7 can discharge credit cards, medical bills, and personal loans.
                   </p>
                   <ul className="space-y-2 text-muted-foreground">
@@ -119,7 +120,7 @@ const Bankruptcy = () => {
                   </div>
                   <h3 className="text-2xl font-display font-semibold mb-4">Chapter 13 Bankruptcy</h3>
                   <p className="text-muted-foreground leading-relaxed mb-4">
-                    Reorganize debt with a 3-5 year repayment plan. Keep your home and car while catching 
+                    Reorganize debt with a 3-5 year repayment plan. Keep your home and car while catching
                     up on missed payments and eliminating unsecured debt.
                   </p>
                   <ul className="space-y-2 text-muted-foreground">

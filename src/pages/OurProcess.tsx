@@ -4,6 +4,7 @@ import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { Phone, Mail, FileText, Calendar, MessageSquare, Gavel, CheckCircle2, Clock } from "lucide-react";
 import { Link } from "react-router-dom";
+import { CONTACT_INFO } from "@/constants/contact";
 
 const OurProcess = () => {
   return (
@@ -18,14 +19,14 @@ const OurProcess = () => {
                 What to Expect: Our Process
               </h1>
               <p className="text-xl text-muted-foreground leading-relaxed mb-8">
-                Transparency from day one. Here's exactly what happens when you choose Premier Law.
+                Transparency from day one. Here's exactly what happens when you choose {CONTACT_INFO.brandName}.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <Button size="lg" variant="hero" asChild>
                   <Link to="/contact">Start Your Free Consultation</Link>
                 </Button>
                 <Button size="lg" variant="outline" asChild>
-                  <a href="tel:+14239286106">(423) 928-6106</a>
+                  <a href={`tel:${CONTACT_INFO.phone.replace(/\D/g, '')}`}>{CONTACT_INFO.phone}</a>
                 </Button>
               </div>
             </div>
@@ -69,7 +70,7 @@ const OurProcess = () => {
           <div className="container px-4 mx-auto">
             <div className="max-w-4xl mx-auto">
               <h2 className="text-4xl font-display font-bold text-center mb-16">Your Journey With Us: 6 Steps</h2>
-              
+
               <div className="space-y-12">
                 {/* Step 1 */}
                 <div className="flex gap-6">
@@ -86,7 +87,7 @@ const OurProcess = () => {
                       </span>
                     </div>
                     <p className="text-muted-foreground mb-4">
-                      Call us, submit a form, or chat with our AI assistant. We'll respond within 1 hour during 
+                      Call us, submit a form, or chat with our AI assistant. We'll respond within 1 hour during
                       business hours to schedule your free consultation.
                     </p>
                     <div className="bg-muted/30 p-4 rounded-lg">
@@ -115,7 +116,7 @@ const OurProcess = () => {
                       </span>
                     </div>
                     <p className="text-muted-foreground mb-4">
-                      Meet with an experienced attorney who will listen to your situation, answer your questions, 
+                      Meet with an experienced attorney who will listen to your situation, answer your questions,
                       and provide an honest case assessment.
                     </p>
                     <div className="bg-muted/30 p-4 rounded-lg">
@@ -146,7 +147,7 @@ const OurProcess = () => {
                       </span>
                     </div>
                     <p className="text-muted-foreground mb-4">
-                      Sign the engagement agreement and provide necessary documents. We handle the heavy lifting 
+                      Sign the engagement agreement and provide necessary documents. We handle the heavy lifting
                       of gathering records, evidence, and filing paperwork.
                     </p>
                     <div className="bg-muted/30 p-4 rounded-lg">
@@ -182,7 +183,7 @@ const OurProcess = () => {
                       </span>
                     </div>
                     <p className="text-muted-foreground mb-4">
-                      We aggressively pursue your case while keeping you informed every step of the way. 
+                      We aggressively pursue your case while keeping you informed every step of the way.
                       You'll receive weekly status updates and can contact us anytime.
                     </p>
                     <div className="bg-muted/30 p-4 rounded-lg">
@@ -213,7 +214,7 @@ const OurProcess = () => {
                       </span>
                     </div>
                     <p className="text-muted-foreground mb-4">
-                      Whether through settlement, discharge, approval, or trial victory—we'll fight until 
+                      Whether through settlement, discharge, approval, or trial victory—we'll fight until
                       we achieve the best possible outcome for your situation.
                     </p>
                     <div className="bg-muted/30 p-4 rounded-lg">
@@ -244,7 +245,7 @@ const OurProcess = () => {
                       </span>
                     </div>
                     <p className="text-muted-foreground mb-4">
-                      We ensure all paperwork is finalized, funds are distributed properly, and you understand 
+                      We ensure all paperwork is finalized, funds are distributed properly, and you understand
                       your next steps. Our relationship doesn't end when your case does.
                     </p>
                     <div className="bg-muted/30 p-4 rounded-lg">
@@ -359,7 +360,7 @@ const OurProcess = () => {
                 </Card>
               </div>
               <p className="text-sm text-muted-foreground text-center mt-8">
-                *These are average timelines. Your case may be faster or slower depending on complexity, 
+                *These are average timelines. Your case may be faster or slower depending on complexity,
                 court schedules, and other factors. We'll provide a personalized timeline during your consultation.
               </p>
             </div>
@@ -372,7 +373,7 @@ const OurProcess = () => {
             <div className="max-w-4xl mx-auto">
               <h2 className="text-4xl font-display font-bold text-center mb-12">Documents to Prepare</h2>
               <p className="text-lg text-muted-foreground text-center mb-12">
-                Gathering these documents before your consultation will help us evaluate your case faster. 
+                Gathering these documents before your consultation will help us evaluate your case faster.
                 Don't worry if you don't have everything—we can help you obtain missing records.
               </p>
 
@@ -447,7 +448,7 @@ const OurProcess = () => {
             <div className="max-w-3xl mx-auto text-center">
               <h2 className="text-4xl font-display font-bold mb-6">Ready to Get Started?</h2>
               <p className="text-xl text-muted-foreground mb-8">
-                Schedule your free consultation today. We'll respond within 1 hour and walk you through 
+                Schedule your free consultation today. We'll respond within 1 hour and walk you through
                 every step of your case.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
@@ -455,7 +456,7 @@ const OurProcess = () => {
                   <Link to="/contact">Schedule Free Consultation</Link>
                 </Button>
                 <Button size="xl" variant="outline" asChild>
-                  <a href="tel:+14239286106">Call (423) 928-6106</a>
+                  <a href={`tel:${CONTACT_INFO.phone.replace(/\D/g, '')}`}>Call {CONTACT_INFO.phone}</a>
                 </Button>
               </div>
             </div>

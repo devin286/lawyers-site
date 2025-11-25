@@ -4,6 +4,7 @@ import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { Heart, AlertCircle, Phone } from "lucide-react";
 import { Link } from "react-router-dom";
+import { CONTACT_INFO } from "@/constants/contact";
 
 const MedicalMalpractice = () => {
   return (
@@ -113,7 +114,7 @@ const MedicalMalpractice = () => {
                 <Link to="/contact#contact">Request Free Review</Link>
               </Button>
               <Button size="xl" variant="outline" asChild>
-                <a href="tel:+14235551234">(423) 555-1234</a>
+                <a href={`tel:${CONTACT_INFO.phone.replace(/\D/g, '')}`}>{CONTACT_INFO.phone}</a>
               </Button>
             </div>
           </div>

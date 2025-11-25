@@ -3,14 +3,6 @@ import { Link } from "react-router-dom";
 
 const locations = [
   {
-    city: "Johnson City",
-    areas: [
-      { name: "Bankruptcy", link: "/locations/johnson-city/bankruptcy" },
-      { name: "Personal Injury", link: "/locations/johnson-city/personal-injury" },
-      { name: "Disability", link: "/locations/johnson-city/disability" },
-    ],
-  },
-  {
     city: "Bristol",
     areas: [
       { name: "Bankruptcy", link: "/locations/bristol/bankruptcy" },

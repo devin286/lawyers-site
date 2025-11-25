@@ -4,6 +4,7 @@ import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { FileCheck, AlertCircle, CheckCircle2 } from "lucide-react";
 import { Link } from "react-router-dom";
+import { CONTACT_INFO } from "@/constants/contact";
 
 const Disability = () => {
   return (
@@ -33,13 +34,13 @@ const Disability = () => {
             <div className="max-w-4xl mx-auto">
               <h2 className="text-4xl font-display font-bold mb-6">Fighting for Your SSDI Benefits</h2>
               <p className="text-lg text-muted-foreground leading-relaxed mb-6">
-                Social Security Disability Insurance (SSDI) provides crucial income for individuals who cannot work due 
-                to a qualifying medical condition. Unfortunately, over 70% of initial applications are denied—often for 
+                Social Security Disability Insurance (SSDI) provides crucial income for individuals who cannot work due
+                to a qualifying medical condition. Unfortunately, over 70% of initial applications are denied—often for
                 technical reasons, incomplete medical evidence, or procedural errors.
               </p>
               <p className="text-lg text-muted-foreground leading-relaxed">
-                Our experienced disability attorneys serve Johnson City, Bristol, Kingsport, and throughout the Tri-Cities. 
-                We handle every stage of the process, from initial applications to federal court appeals, ensuring you have 
+                Our experienced disability attorneys serve Kingsport, Bristol, and throughout the Tri-Cities.
+                We handle every stage of the process, from initial applications to federal court appeals, ensuring you have
                 the strongest case possible.
               </p>
             </div>
@@ -80,7 +81,7 @@ const Disability = () => {
                   </div>
                   <h3 className="text-2xl font-display font-semibold mb-4">SSDI Application Process</h3>
                   <p className="text-muted-foreground leading-relaxed mb-4">
-                    Navigate the complex application process with confidence. We gather medical records, complete 
+                    Navigate the complex application process with confidence. We gather medical records, complete
                     paperwork accurately, and submit a comprehensive application that maximizes your approval chances.
                   </p>
                   <ul className="space-y-2 text-muted-foreground">
@@ -107,7 +108,7 @@ const Disability = () => {
                   </div>
                   <h3 className="text-2xl font-display font-semibold mb-4">SSDI Denials & Appeals</h3>
                   <p className="text-muted-foreground leading-relaxed mb-4">
-                    Don't give up after a denial. We handle all levels of appeals including reconsideration, 
+                    Don't give up after a denial. We handle all levels of appeals including reconsideration,
                     administrative hearings, Appeals Council review, and federal court litigation.
                   </p>
                   <ul className="space-y-2 text-muted-foreground">
@@ -152,8 +153,8 @@ const Disability = () => {
                 </ul>
               </div>
               <p className="text-lg text-muted-foreground leading-relaxed">
-                Common qualifying conditions include back injuries, arthritis, heart disease, depression, anxiety, PTSD, 
-                cancer, diabetes complications, chronic pain, neurological disorders, and many others. We'll evaluate your 
+                Common qualifying conditions include back injuries, arthritis, heart disease, depression, anxiety, PTSD,
+                cancer, diabetes complications, chronic pain, neurological disorders, and many others. We'll evaluate your
                 eligibility for free.
               </p>
             </div>

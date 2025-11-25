@@ -16,7 +16,7 @@ const AutoAccidents = () => {
                 Auto Accident Attorneys
               </h1>
               <p className="text-xl text-muted-foreground leading-relaxed mb-8">
-                Maximum compensation for car accident victims in Johnson City, Bristol, and Kingsport
+                Maximum compensation for car accident victims in Kingsport, Bristol, and the Tri-Cities
               </p>
               <Link to="/contact">
                 <Button size="lg" variant="hero">
@@ -35,7 +35,7 @@ const AutoAccidents = () => {
                 <div>
                   <h3 className="font-semibold mb-2">Time-Sensitive: Tennessee's Statute of Limitations</h3>
                   <p className="text-muted-foreground">
-                    You have only <strong>ONE YEAR</strong> from the date of your accident to file a lawsuit in Tennessee. 
+                    You have only <strong>ONE YEAR</strong> from the date of your accident to file a lawsuit in Tennessee.
                     Don't wait—evidence disappears and witnesses' memories fade. Contact us immediately.
                   </p>
                 </div>
@@ -43,12 +43,12 @@ const AutoAccidents = () => {
 
               <h2 className="text-4xl font-display font-bold mb-6">Experienced Car Accident Representation</h2>
               <p className="text-lg text-muted-foreground leading-relaxed mb-6">
-                Car accidents cause devastating injuries, mounting medical bills, lost wages, and lasting pain. Insurance companies 
+                Car accidents cause devastating injuries, mounting medical bills, lost wages, and lasting pain. Insurance companies
                 prioritize profits over your recovery—offering lowball settlements before you know the full extent of your injuries.
               </p>
               <p className="text-lg text-muted-foreground leading-relaxed">
-                Our aggressive auto accident attorneys fight for every dollar you deserve. We handle all types of crashes throughout 
-                the Tri-Cities region: rear-end collisions, T-bone accidents, head-on crashes, multi-vehicle pileups, drunk driving 
+                Our aggressive auto accident attorneys fight for every dollar you deserve. We handle all types of crashes throughout
+                the Tri-Cities region: rear-end collisions, T-bone accidents, head-on crashes, multi-vehicle pileups, drunk driving
                 accidents, distracted driving, and hit-and-runs.
               </p>
             </div>
@@ -63,35 +63,35 @@ const AutoAccidents = () => {
                 <div className="bg-card border rounded-lg p-6">
                   <h3 className="text-xl font-semibold mb-3">1. Ensure Safety & Call 911</h3>
                   <p className="text-muted-foreground">
-                    Check for injuries. Move to a safe location if possible. Call police even for "minor" accidents—official reports 
+                    Check for injuries. Move to a safe location if possible. Call police even for "minor" accidents—official reports
                     are crucial evidence.
                   </p>
                 </div>
                 <div className="bg-card border rounded-lg p-6">
                   <h3 className="text-xl font-semibold mb-3">2. Seek Medical Attention Immediately</h3>
                   <p className="text-muted-foreground">
-                    Some injuries (whiplash, internal bleeding, concussions) don't show symptoms immediately. Get evaluated at an ER 
+                    Some injuries (whiplash, internal bleeding, concussions) don't show symptoms immediately. Get evaluated at an ER
                     or urgent care. Delayed treatment hurts your case and your health.
                   </p>
                 </div>
                 <div className="bg-card border rounded-lg p-6">
                   <h3 className="text-xl font-semibold mb-3">3. Document Everything</h3>
                   <p className="text-muted-foreground">
-                    Take photos of vehicle damage, road conditions, injuries, and the accident scene. Get contact information from 
+                    Take photos of vehicle damage, road conditions, injuries, and the accident scene. Get contact information from
                     witnesses and other drivers. Keep all medical records and bills.
                   </p>
                 </div>
                 <div className="bg-card border rounded-lg p-6">
                   <h3 className="text-xl font-semibold mb-3">4. Don't Talk to Insurance Companies</h3>
                   <p className="text-muted-foreground">
-                    Report the accident to your insurer, but don't give recorded statements or accept settlements without legal advice. 
+                    Report the accident to your insurer, but don't give recorded statements or accept settlements without legal advice.
                     Insurance adjusters use your words against you. Let us handle all communication.
                   </p>
                 </div>
                 <div className="bg-card border rounded-lg p-6">
                   <h3 className="text-xl font-semibold mb-3">5. Contact Our Attorneys Immediately</h3>
                   <p className="text-muted-foreground">
-                    The sooner we investigate, the stronger your case. We preserve evidence, interview witnesses, and protect your rights 
+                    The sooner we investigate, the stronger your case. We preserve evidence, interview witnesses, and protect your rights
                     while you focus on recovery. Consultations are always free.
                   </p>
                 </div>

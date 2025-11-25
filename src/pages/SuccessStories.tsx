@@ -10,10 +10,10 @@ const successStories = [
   // Bankruptcy Success Stories
   {
     category: "Bankruptcy",
-    city: "Johnson City",
+    city: "Kingsport",
     title: "Family Saves Home from Foreclosure",
     result: "$85,000 in Debt Eliminated",
-    description: "Johnson City family facing foreclosure filed Chapter 13 bankruptcy. We helped them catch up on $12,000 in missed mortgage payments over 5 years while eliminating $85,000 in credit card and medical debt. They kept their home and got a fresh start.",
+    description: "Kingsport family facing foreclosure filed Chapter 13 bankruptcy. We helped them catch up on $12,000 in missed mortgage payments over 5 years while eliminating $85,000 in credit card and medical debt. They kept their home and got a fresh start.",
     icon: Trophy
   },
   {
@@ -35,10 +35,10 @@ const successStories = [
   // SSDI Success Stories
   {
     category: "Disability",
-    city: "Johnson City",
+    city: "Bristol",
     title: "Denied Twice, Won at Hearing",
     result: "$42,000 in Back Pay",
-    description: "Johnson City client with chronic back pain was denied twice. We appealed to hearing level, presented comprehensive medical evidence, and won full benefits plus $42,000 in retroactive payments.",
+    description: "Bristol client with chronic back pain was denied twice. We appealed to hearing level, presented comprehensive medical evidence, and won full benefits plus $42,000 in retroactive payments.",
     icon: Scale
   },
   {
@@ -60,10 +60,10 @@ const successStories = [
   // Personal Injury Success Stories
   {
     category: "Personal Injury",
-    city: "Johnson City",
+    city: "Kingsport",
     title: "Rear-End Collision on I-26",
     result: "$275,000 Settlement",
-    description: "Client rear-ended by commercial truck on I-26 near Johnson City suffered herniated discs requiring surgery. Insurance initially offered $45,000. We fought and secured $275,000 settlement.",
+    description: "Client rear-ended by commercial truck on I-26 near Kingsport suffered herniated discs requiring surgery. Insurance initially offered $45,000. We fought and secured $275,000 settlement.",
     icon: DollarSign
   },
   {
@@ -84,16 +84,16 @@ const successStories = [
   },
   {
     category: "Personal Injury",
-    city: "Johnson City",
+    city: "Bristol",
     title: "Wrongful Death - Drunk Driver",
     result: "$500,000 Settlement",
-    description: "Johnson City family lost loved one to drunk driver. We pursued maximum policy limits and secured $500,000 settlement to help family with financial stability and justice.",
+    description: "Bristol family lost loved one to drunk driver. We pursued maximum policy limits and secured $500,000 settlement to help family with financial stability and justice.",
     icon: DollarSign
   },
 ];
 
 const categories = ["All", "Bankruptcy", "Disability", "Personal Injury"];
-const cities = ["All Cities", "Johnson City", "Bristol", "Kingsport"];
+const cities = ["All Cities", "Kingsport", "Bristol"];
 
 const SuccessStories = () => {
   const [selectedCategory, setSelectedCategory] = useState("All");
@@ -203,9 +203,9 @@ const SuccessStories = () => {
             <Card className="max-w-4xl mx-auto p-8 bg-accent/5 border-accent/20">
               <h2 className="text-3xl font-display font-bold mb-4 text-center">Important Disclaimer</h2>
               <p className="text-muted-foreground leading-relaxed text-center">
-                These case results are provided for informational purposes only. Every case is unique, and past results 
-                do not guarantee or predict future outcomes. The value of your case depends on many factors including the 
-                severity of injuries, available insurance, liability issues, and specific facts. Schedule a free consultation 
+                These case results are provided for informational purposes only. Every case is unique, and past results
+                do not guarantee or predict future outcomes. The value of your case depends on many factors including the
+                severity of injuries, available insurance, liability issues, and specific facts. Schedule a free consultation
                 for a realistic assessment of your individual case.
               </p>
             </Card>

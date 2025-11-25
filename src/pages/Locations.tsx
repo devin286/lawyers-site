@@ -4,15 +4,17 @@ import { Card } from "@/components/ui/card";
 import { MapPin, Phone, Clock } from "lucide-react";
 import { Link } from "react-router-dom";
 
+import { CONTACT_INFO } from "@/constants/contact";
+
 const locations = [
   {
-    city: "Johnson City",
-    county: "Washington County",
-    description: "Serving Johnson City and the surrounding areas with comprehensive legal services",
+    city: "Kingsport",
+    county: "Sullivan/Hawkins",
+    description: "Experienced attorneys serving the Kingsport community",
     areas: [
-      { name: "Bankruptcy", link: "/locations/johnson-city/bankruptcy" },
-      { name: "SSDI / Disability", link: "/locations/johnson-city/disability" },
-      { name: "Personal Injury", link: "/locations/johnson-city/personal-injury" },
+      { name: "Bankruptcy", link: "/locations/kingsport/bankruptcy" },
+      { name: "SSDI / Disability", link: "/locations/kingsport/disability" },
+      { name: "Personal Injury", link: "/locations/kingsport/personal-injury" },
     ]
   },
   {
@@ -23,16 +25,6 @@ const locations = [
       { name: "Bankruptcy", link: "/locations/bristol/bankruptcy" },
       { name: "SSDI / Disability", link: "/locations/bristol/disability" },
       { name: "Personal Injury", link: "/locations/bristol/personal-injury" },
-    ]
-  },
-  {
-    city: "Kingsport",
-    county: "Sullivan County",
-    description: "Experienced attorneys serving the Kingsport community",
-    areas: [
-      { name: "Bankruptcy", link: "/locations/kingsport/bankruptcy" },
-      { name: "SSDI / Disability", link: "/locations/kingsport/disability" },
-      { name: "Personal Injury", link: "/locations/kingsport/personal-injury" },
     ]
   },
 ];
@@ -140,33 +132,90 @@ const Locations = () => {
 
         <section className="py-24 bg-muted/30">
           <div className="container px-4 mx-auto">
-            <div className="max-w-4xl mx-auto">
-              <Card className="p-8 bg-card">
-                <div className="text-center mb-8">
-                  <h2 className="text-3xl font-display font-bold mb-4">Our Office</h2>
-                  <div className="space-y-2 text-muted-foreground">
-                    <p className="flex items-center justify-center gap-2">
-                      <MapPin className="h-5 w-5 text-accent" />
-                      123 Main Street, Johnson City, TN 37601
-                    </p>
-                    <p className="flex items-center justify-center gap-2">
-                      <Phone className="h-5 w-5 text-accent" />
-                      (423) 555-0123
-                    </p>
-                    <p className="flex items-center justify-center gap-2">
-                      <Clock className="h-5 w-5 text-accent" />
-                      Monday - Friday: 9:00 AM - 5:00 PM
-                    </p>
+            <div className="max-w-6xl mx-auto">
+              <h2 className="text-3xl font-display font-bold mb-12 text-center">Our Offices</h2>
+
+              <div className="grid md:grid-cols-2 gap-8">
+                {/* Kingsport Office */}
+                <Card className="p-8 bg-card">
+                  <div className="text-center mb-6">
+                    <h3 className="text-2xl font-bold mb-4">Kingsport</h3>
+                    <div className="space-y-2 text-muted-foreground mb-6">
+                      <p className="flex items-center justify-center gap-2">
+                        <MapPin className="h-5 w-5 text-accent" />
+                        {CONTACT_INFO.locations.kingsport.address}
+                      </p>
+                      <p className="flex items-center justify-center gap-2">
+                        <Phone className="h-5 w-5 text-accent" />
+                        {CONTACT_INFO.phone}
+                      </p>
+                      <p className="flex items-center justify-center gap-2">
+                        <Clock className="h-5 w-5 text-accent" />
+                        Mon - Fri: 8:00 AM - 5:00 PM
+                      </p>
+                    </div>
+                    <div className="w-full h-64 bg-muted rounded-lg overflow-hidden">
+                      <iframe
+                        src="https://maps.google.com/maps?width=100%25&height=600&hl=en&q=2809%20E%20Center%20St,%20Kingsport,%20TN%2037664+(Dean%20Greer%20%26%20Associates)&t=&z=14&ie=UTF8&iwloc=B&output=embed"
+                        width="100%"
+                        height="100%"
+                        style={{ border: 0 }}
+                        allowFullScreen
+                        loading="lazy"
+                        referrerPolicy="no-referrer-when-downgrade"
+                        title="Kingsport Office Map"
+                      ></iframe>
+                    </div>
                   </div>
-                </div>
-                <div className="text-center">
-                  <Link to="/contact">
-                    <button className="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium ring-offset-background transition-all duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 bg-accent text-accent-foreground hover:bg-accent/90 shadow-lg hover:shadow-xl font-semibold h-12 rounded-lg px-8">
-                      Schedule Your Free Consultation
-                    </button>
-                  </Link>
-                </div>
-              </Card>
+                  <div className="text-center">
+                    <Link to="/contact">
+                      <button className="w-full inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium ring-offset-background transition-all duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 bg-accent text-accent-foreground hover:bg-accent/90 shadow-lg hover:shadow-xl font-semibold h-12 rounded-lg px-8">
+                        Schedule Consultation
+                      </button>
+                    </Link>
+                  </div>
+                </Card>
+
+                {/* Bristol Office */}
+                <Card className="p-8 bg-card">
+                  <div className="text-center mb-6">
+                    <h3 className="text-2xl font-bold mb-4">Bristol</h3>
+                    <div className="space-y-2 text-muted-foreground mb-6">
+                      <p className="flex items-center justify-center gap-2">
+                        <MapPin className="h-5 w-5 text-accent" />
+                        {CONTACT_INFO.locations.bristol.address}
+                      </p>
+                      <p className="flex items-center justify-center gap-2">
+                        <Phone className="h-5 w-5 text-accent" />
+                        {CONTACT_INFO.phone}
+                      </p>
+                      <p className="flex items-center justify-center gap-2">
+                        <Clock className="h-5 w-5 text-accent" />
+                        Mon - Fri: 8:00 AM - 5:00 PM
+                      </p>
+                    </div>
+                    <div className="w-full h-64 bg-muted rounded-lg overflow-hidden">
+                      <iframe
+                        src="https://maps.google.com/maps?width=100%25&height=600&hl=en&q=2151%20Volunteer%20Parkway,%20Bristol,%20TN%2037620+(Dean%20Greer%20%26%20Associates)&t=&z=14&ie=UTF8&iwloc=B&output=embed"
+                        width="100%"
+                        height="100%"
+                        style={{ border: 0 }}
+                        allowFullScreen
+                        loading="lazy"
+                        referrerPolicy="no-referrer-when-downgrade"
+                        title="Bristol Office Map"
+                      ></iframe>
+                    </div>
+                  </div>
+                  <div className="text-center">
+                    <Link to="/contact">
+                      <button className="w-full inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium ring-offset-background transition-all duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 bg-accent text-accent-foreground hover:bg-accent/90 shadow-lg hover:shadow-xl font-semibold h-12 rounded-lg px-8">
+                        Schedule Consultation
+                      </button>
+                    </Link>
+                  </div>
+                </Card>
+              </div>
             </div>
           </div>
         </section>

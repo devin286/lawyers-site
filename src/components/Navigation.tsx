@@ -14,9 +14,7 @@ import {
   AccordionTrigger,
 } from "@/components/ui/accordion";
 import { MegaMenuPracticeAreas } from "./navigation/MegaMenuPracticeAreas";
-import { MegaMenuLocations } from "./navigation/MegaMenuLocations";
-import { DropdownResources } from "./navigation/DropdownResources";
-import { DropdownAbout } from "./navigation/DropdownAbout";
+import { CONTACT_INFO } from "@/constants/contact";
 
 export const Navigation = () => {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -37,190 +35,100 @@ export const Navigation = () => {
 
   return (
     <nav
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        isScrolled
-          ? "bg-background/95 backdrop-blur-md shadow-lg"
-          : "bg-background/80 backdrop-blur-sm"
-      }`}
+      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${isScrolled
+        ? "bg-background/95 backdrop-blur-md shadow-lg"
+        : "bg-background/80 backdrop-blur-sm"
+        }`}
     >
-      <div className="container px-4 mx-auto">
-        <div className="flex items-center justify-between h-20">
-          {/* Logo */}
-          <Link to="/" className="flex items-center gap-2 group">
-            <Scale className="h-8 w-8 text-accent transition-colors" />
-            <span className="text-2xl font-bold text-foreground transition-colors">
-              Premier Law
-            </span>
+      <div className="flex items-center justify-between h-20">
+        {/* Logo */}
+        <Link to="/" className="flex items-center gap-2 group">
+          <Scale className="h-8 w-8 text-accent transition-colors" />
+          <span className="text-2xl font-bold text-foreground transition-colors">
+            {CONTACT_INFO.brandName}
+          </span>
+        </Link>
+
+        {/* Desktop Navigation */}
+        <div className="hidden md:flex items-center gap-8">
+          {/* Practice Areas */}
+          <HoverCard openDelay={50} closeDelay={100}>
+            <HoverCardTrigger asChild>
+              <button className="group inline-flex h-10 items-center justify-center rounded-md text-sm font-medium text-foreground hover:text-accent transition-colors">
+                Practice Areas
+                <ChevronDown className="ml-1 h-3 w-3 transition duration-200 group-data-[state=open]:rotate-180" />
+              </button>
+            </HoverCardTrigger>
+            <HoverCardContent side="bottom" align="start" sideOffset={6} className="p-0 w-[600px]">
+              <MegaMenuPracticeAreas />
+            </HoverCardContent>
+          </HoverCard>
+
+          <Link
+            to="/attorneys"
+            className="text-sm font-medium text-foreground hover:text-accent transition-colors"
+          >
+            Meet Our Attorneys
           </Link>
 
-          {/* Desktop Navigation */}
-          <div className="hidden md:flex items-center gap-6">
-            {/* Practice Areas */}
-            <HoverCard openDelay={50} closeDelay={100}>
-              <HoverCardTrigger asChild>
-                <button className="group inline-flex h-10 items-center justify-center rounded-md px-4 text-sm font-medium text-foreground hover:text-accent transition-colors">
-                  Practice Areas
-                  <ChevronDown className="ml-1 h-3 w-3 transition duration-200 group-data-[state=open]:rotate-180" />
-                </button>
-              </HoverCardTrigger>
-              <HoverCardContent side="bottom" align="start" sideOffset={6} className="p-0 w-[600px]">
-                <MegaMenuPracticeAreas />
-              </HoverCardContent>
-            </HoverCard>
-
-            {/* Locations */}
-            <HoverCard openDelay={50} closeDelay={100}>
-              <HoverCardTrigger asChild>
-                <button className="group inline-flex h-10 items-center justify-center rounded-md px-4 text-sm font-medium text-foreground hover:text-accent transition-colors">
-                  Locations
-                  <ChevronDown className="ml-1 h-3 w-3 transition duration-200 group-data-[state=open]:rotate-180" />
-                </button>
-              </HoverCardTrigger>
-              <HoverCardContent side="bottom" align="start" sideOffset={6} className="p-0 w-[500px]">
-                <MegaMenuLocations />
-              </HoverCardContent>
-            </HoverCard>
-
-            {/* Resources */}
-            <HoverCard openDelay={50} closeDelay={100}>
-              <HoverCardTrigger asChild>
-                <button className="group inline-flex h-10 items-center justify-center rounded-md px-4 text-sm font-medium text-foreground hover:text-accent transition-colors">
-                  Resources
-                  <ChevronDown className="ml-1 h-3 w-3 transition duration-200 group-data-[state=open]:rotate-180" />
-                </button>
-              </HoverCardTrigger>
-              <HoverCardContent side="bottom" align="start" sideOffset={6} className="p-0 w-[280px]">
-                <DropdownResources />
-              </HoverCardContent>
-            </HoverCard>
-
-            {/* About */}
-            <HoverCard openDelay={50} closeDelay={100}>
-              <HoverCardTrigger asChild>
-                <button className="group inline-flex h-10 items-center justify-center rounded-md px-4 text-sm font-medium text-foreground hover:text-accent transition-colors">
-                  About
-                  <ChevronDown className="ml-1 h-3 w-3 transition duration-200 group-data-[state=open]:rotate-180" />
-                </button>
-              </HoverCardTrigger>
-              <HoverCardContent side="bottom" align="start" sideOffset={6} className="p-0 w-auto">
-                <DropdownAbout />
-              </HoverCardContent>
-            </HoverCard>
-
-            <Link
-              to="/contact"
-              className="font-medium text-foreground hover:text-accent transition-colors"
-            >
-              Contact
-            </Link>
-
-            <Button variant="hero" asChild>
-              <Link to="/contact#contact">Free Consultation</Link>
-            </Button>
-          </div>
-
-          {/* Mobile Menu Button */}
-          <button
-            className="md:hidden"
-            onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
+          <Link
+            to="/success-stories"
+            className="text-sm font-medium text-foreground hover:text-accent transition-colors"
           >
-            {isMobileMenuOpen ? (
-              <X className="h-6 w-6 text-foreground" />
-            ) : (
-              <Menu className="h-6 w-6 text-foreground" />
-            )}
-          </button>
+            Reviews
+          </Link>
+
+          <Link
+            to="/faq"
+            className="text-sm font-medium text-foreground hover:text-accent transition-colors"
+          >
+            FAQ
+          </Link>
+
+          <Link
+            to="/contact"
+            className="text-sm font-medium text-foreground hover:text-accent transition-colors"
+          >
+            Contact
+          </Link>
+
+          <Button variant="hero" asChild>
+            <Link to="/contact#contact">Free Consultation</Link>
+          </Button>
         </div>
+
+        {/* Mobile Menu Button */}
+        <button
+          className="md:hidden"
+          onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
+        >
+          {isMobileMenuOpen ? (
+            <X className="h-6 w-6 text-foreground" />
+          ) : (
+            <Menu className="h-6 w-6 text-foreground" />
+          )}
+        </button>
       </div>
 
       {/* Mobile Menu */}
       {isMobileMenuOpen && (
-        <div className="md:hidden py-4 bg-background/95 backdrop-blur-md rounded-b-lg shadow-lg">
-          <div className="flex flex-col gap-4">
-            <Accordion type="single" collapsible className="w-full px-4">
+        <div className="md:hidden py-4 bg-background/95 backdrop-blur-md rounded-b-lg shadow-lg border-t">
+          <div className="flex flex-col gap-2 px-4">
+            <Accordion type="single" collapsible className="w-full">
               <AccordionItem value="practice-areas" className="border-b-0">
-                <AccordionTrigger className="font-medium py-2">
+                <AccordionTrigger className="font-medium py-3 text-lg">
                   Practice Areas
                 </AccordionTrigger>
                 <AccordionContent>
-                  <div className="flex flex-col gap-2 pl-4">
-                    <Link to="/bankruptcy" className="py-2 font-medium text-foreground hover:text-accent transition-colors">
+                  <div className="flex flex-col gap-3 pl-4 pb-2">
+                    <Link to="/bankruptcy" className="text-base font-medium text-muted-foreground hover:text-accent">
                       Bankruptcy
                     </Link>
-                    <Link to="/personal-injury" className="py-2 font-medium text-foreground hover:text-accent transition-colors">
+                    <Link to="/personal-injury" className="text-base font-medium text-muted-foreground hover:text-accent">
                       Personal Injury
                     </Link>
-                    <Link to="/disability" className="py-2 font-medium text-foreground hover:text-accent transition-colors">
+                    <Link to="/disability" className="text-base font-medium text-muted-foreground hover:text-accent">
                       Disability
-                    </Link>
-                    <Link to="/family-law" className="py-2 font-medium text-foreground hover:text-accent transition-colors">
-                      Family Law
-                    </Link>
-                    <Link to="/estate-planning" className="py-2 font-medium text-foreground hover:text-accent transition-colors">
-                      Estate Planning
-                    </Link>
-                    <Link to="/criminal-defense" className="py-2 font-medium text-foreground hover:text-accent transition-colors">
-                      Criminal Defense
-                    </Link>
-                  </div>
-                </AccordionContent>
-              </AccordionItem>
-
-              <AccordionItem value="locations" className="border-b-0">
-                <AccordionTrigger className="font-medium py-2">
-                  Locations
-                </AccordionTrigger>
-                <AccordionContent>
-                  <div className="flex flex-col gap-2 pl-4">
-                    <Link to="/locations" className="py-2 font-medium text-foreground hover:text-accent transition-colors">
-                      All Locations
-                    </Link>
-                    <Link to="/locations/johnson-city/personal-injury" className="py-2 font-medium text-foreground hover:text-accent transition-colors">
-                      Johnson City
-                    </Link>
-                    <Link to="/locations/bristol/personal-injury" className="py-2 font-medium text-foreground hover:text-accent transition-colors">
-                      Bristol
-                    </Link>
-                    <Link to="/locations/kingsport/personal-injury" className="py-2 font-medium text-foreground hover:text-accent transition-colors">
-                      Kingsport
-                    </Link>
-                  </div>
-                </AccordionContent>
-              </AccordionItem>
-
-              <AccordionItem value="resources" className="border-b-0">
-                <AccordionTrigger className="font-medium py-2">
-                  Resources
-                </AccordionTrigger>
-                <AccordionContent>
-                  <div className="flex flex-col gap-2 pl-4">
-                    <Link to="/blog" className="py-2 font-medium text-foreground hover:text-accent transition-colors">
-                      Blog
-                    </Link>
-                    <Link to="/success-stories" className="py-2 font-medium text-foreground hover:text-accent transition-colors">
-                      Success Stories
-                    </Link>
-                    <Link to="/faq" className="py-2 font-medium text-foreground hover:text-accent transition-colors">
-                      FAQ
-                    </Link>
-                    <Link to="/bankruptcy-calculator" className="py-2 font-medium text-foreground hover:text-accent transition-colors">
-                      Calculators
-                    </Link>
-                  </div>
-                </AccordionContent>
-              </AccordionItem>
-
-              <AccordionItem value="about" className="border-b-0">
-                <AccordionTrigger className="font-medium py-2">
-                  About
-                </AccordionTrigger>
-                <AccordionContent>
-                  <div className="flex flex-col gap-2 pl-4">
-                    <Link to="/about" className="py-2 font-medium text-foreground hover:text-accent transition-colors">
-                      Our Story
-                    </Link>
-                    <Link to="/attorneys" className="py-2 font-medium text-foreground hover:text-accent transition-colors">
-                      Meet Our Team
                     </Link>
                   </div>
                 </AccordionContent>
@@ -228,16 +136,36 @@ export const Navigation = () => {
             </Accordion>
 
             <Link
+              to="/attorneys"
+              className="py-3 text-lg font-medium text-foreground hover:text-accent border-b border-border/50"
+            >
+              Meet Our Attorneys
+            </Link>
+
+            <Link
+              to="/success-stories"
+              className="py-3 text-lg font-medium text-foreground hover:text-accent border-b border-border/50"
+            >
+              Reviews
+            </Link>
+
+            <Link
+              to="/faq"
+              className="py-3 text-lg font-medium text-foreground hover:text-accent border-b border-border/50"
+            >
+              FAQ
+            </Link>
+
+            <Link
               to="/contact"
-              className="px-4 py-2 font-medium text-foreground hover:text-accent transition-colors"
+              className="py-3 text-lg font-medium text-foreground hover:text-accent mb-4"
             >
               Contact
             </Link>
-            <div className="px-4">
-              <Button variant="hero" className="w-full" asChild>
-                <Link to="/contact#contact">Free Consultation</Link>
-              </Button>
-            </div>
+
+            <Button variant="hero" className="w-full text-lg py-6" asChild>
+              <Link to="/contact#contact">Free Consultation</Link>
+            </Button>
           </div>
         </div>
       )}

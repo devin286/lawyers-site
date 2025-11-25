@@ -5,18 +5,19 @@ import { Card } from "@/components/ui/card";
 import { CheckCircle2, DollarSign, CreditCard, FileText, Shield } from "lucide-react";
 import { Link } from "react-router-dom";
 import { ServiceSchema, BreadcrumbSchema } from "@/components/SchemaMarkup";
+import { CONTACT_INFO } from "@/constants/contact";
 import { Helmet } from "react-helmet-async";
 
 const CostAndFees = () => {
   return (
     <div className="min-h-screen">
       <Helmet>
-        <title>Legal Fees & Costs | Transparent Pricing | Johnson City Law Firm</title>
+        <title>Legal Fees & Costs | Transparent Pricing | {CONTACT_INFO.brandName}</title>
         <meta name="description" content="Transparent legal fees with flexible payment options. Free consultations, contingency fees for injury cases, flat rates for bankruptcy. No hidden costs." />
       </Helmet>
-      <ServiceSchema 
+      <ServiceSchema
         name="Legal Fee Consultation"
-        description="Transparent legal fee structures including contingency fees, flat rates, and flexible payment plans for clients in Johnson City, Bristol, and Kingsport."
+        description="Transparent legal fee structures including contingency fees, flat rates, and flexible payment plans for clients in Kingsport, Bristol, and surrounding areas."
         serviceType="Legal Consultation"
       />
       <BreadcrumbSchema items={[
@@ -24,7 +25,7 @@ const CostAndFees = () => {
         { name: "Cost & Fees", url: "/cost-and-fees" }
       ]} />
       <Navigation />
-      
+
       <main className="pt-20">
         {/* Hero Section */}
         <section className="py-24 bg-gradient-to-br from-primary/5 to-accent/5">
@@ -51,7 +52,7 @@ const CostAndFees = () => {
             <div className="max-w-4xl mx-auto text-center mb-16">
               <h2 className="text-4xl font-display font-bold mb-6">Our Pricing Promise</h2>
               <p className="text-lg text-muted-foreground leading-relaxed">
-                Quality legal representation shouldn't be a mystery. We believe in upfront, honest pricing 
+                Quality legal representation shouldn't be a mystery. We believe in upfront, honest pricing
                 so you can make informed decisions about your legal needs.
               </p>
             </div>
@@ -94,7 +95,7 @@ const CostAndFees = () => {
         <section className="py-24 bg-muted/30">
           <div className="container px-4 mx-auto">
             <h2 className="text-4xl font-display font-bold text-center mb-16">Fee Structures by Practice Area</h2>
-            
+
             <div className="max-w-5xl mx-auto space-y-8">
               {/* Personal Injury - Contingency */}
               <Card className="p-8">
@@ -109,7 +110,7 @@ const CostAndFees = () => {
                       <span className="text-muted-foreground ml-2">- No upfront costs</span>
                     </div>
                     <p className="text-muted-foreground mb-6">
-                      We only get paid if you win. Our fee is a percentage of your settlement or award, 
+                      We only get paid if you win. Our fee is a percentage of your settlement or award,
                       typically 33% before trial. You pay nothing unless we recover compensation for you.
                     </p>
                     <ul className="space-y-2">
@@ -149,7 +150,7 @@ const CostAndFees = () => {
                       <span className="text-muted-foreground ml-2">- Predictable costs</span>
                     </div>
                     <p className="text-muted-foreground mb-6">
-                      One flat fee covers all attorney services from start to finish. No hourly billing surprises. 
+                      One flat fee covers all attorney services from start to finish. No hourly billing surprises.
                       Payment plans available to fit your budget during this difficult time.
                     </p>
                     <div className="grid md:grid-cols-2 gap-4 mb-6">
@@ -195,7 +196,7 @@ const CostAndFees = () => {
                       <span className="text-muted-foreground ml-2">- Capped by law</span>
                     </div>
                     <p className="text-muted-foreground mb-6">
-                      SSDI fees are regulated by federal law. You pay nothing upfront and nothing unless you win. 
+                      SSDI fees are regulated by federal law. You pay nothing upfront and nothing unless you win.
                       Our fee is 25% of your back pay, capped at $7,200.
                     </p>
                     <ul className="space-y-2">
@@ -229,7 +230,7 @@ const CostAndFees = () => {
                       <span className="text-muted-foreground ml-2">- Case dependent</span>
                     </div>
                     <p className="text-muted-foreground mb-6">
-                      For family law, criminal defense, estate planning, and business law matters, fees vary 
+                      For family law, criminal defense, estate planning, and business law matters, fees vary
                       based on case complexity. We'll provide a detailed estimate during your consultation.
                     </p>
                     <div className="grid md:grid-cols-2 gap-4 mb-6">
@@ -262,12 +263,12 @@ const CostAndFees = () => {
           <div className="container px-4 mx-auto">
             <div className="max-w-4xl mx-auto">
               <h2 className="text-4xl font-display font-bold text-center mb-12">Flexible Payment Options</h2>
-              
+
               <div className="grid md:grid-cols-2 gap-8">
                 <Card className="p-6">
                   <h3 className="text-xl font-semibold mb-4">Payment Plans</h3>
                   <p className="text-muted-foreground mb-4">
-                    We understand legal fees can be a burden during difficult times. We offer flexible 
+                    We understand legal fees can be a burden during difficult times. We offer flexible
                     payment plans for bankruptcy and other flat-fee cases.
                   </p>
                   <ul className="space-y-2 text-muted-foreground">
@@ -316,13 +317,13 @@ const CostAndFees = () => {
           <div className="container px-4 mx-auto">
             <div className="max-w-4xl mx-auto">
               <h2 className="text-4xl font-display font-bold text-center mb-12">Common Fee Questions</h2>
-              
+
               <div className="space-y-6">
                 <Card className="p-6">
                   <h3 className="text-lg font-semibold mb-2">What if I can't afford attorney fees?</h3>
                   <p className="text-muted-foreground">
-                    For personal injury and SSDI cases, you pay nothing upfront. For bankruptcy and other 
-                    matters, we offer flexible payment plans. During your free consultation, we'll work with 
+                    For personal injury and SSDI cases, you pay nothing upfront. For bankruptcy and other
+                    matters, we offer flexible payment plans. During your free consultation, we'll work with
                     you to find a solution that fits your budget.
                   </p>
                 </Card>
@@ -330,8 +331,8 @@ const CostAndFees = () => {
                 <Card className="p-6">
                   <h3 className="text-lg font-semibold mb-2">Are there any additional costs beyond attorney fees?</h3>
                   <p className="text-muted-foreground">
-                    Some cases have additional costs like court filing fees, expert witness fees, or medical 
-                    record costs. We'll explain all potential costs upfront. For contingency cases, we advance 
+                    Some cases have additional costs like court filing fees, expert witness fees, or medical
+                    record costs. We'll explain all potential costs upfront. For contingency cases, we advance
                     these costs and are only reimbursed if we win.
                   </p>
                 </Card>
@@ -339,7 +340,7 @@ const CostAndFees = () => {
                 <Card className="p-6">
                   <h3 className="text-lg font-semibold mb-2">Do you offer free consultations?</h3>
                   <p className="text-muted-foreground">
-                    Yes! We offer free consultations for all practice areas. This allows us to understand your 
+                    Yes! We offer free consultations for all practice areas. This allows us to understand your
                     situation, explain your options, and provide a clear fee estimate before you make any commitment.
                   </p>
                 </Card>
@@ -347,9 +348,9 @@ const CostAndFees = () => {
                 <Card className="p-6">
                   <h3 className="text-lg font-semibold mb-2">When do I pay attorney fees?</h3>
                   <p className="text-muted-foreground">
-                    Payment timing depends on the case type: Personal injury and SSDI fees are paid from your 
-                    settlement or award. Bankruptcy and flat-fee cases may require partial payment before filing. 
-                    Hourly cases typically require a retainer upfront. We'll clearly explain the payment schedule 
+                    Payment timing depends on the case type: Personal injury and SSDI fees are paid from your
+                    settlement or award. Bankruptcy and flat-fee cases may require partial payment before filing.
+                    Hourly cases typically require a retainer upfront. We'll clearly explain the payment schedule
                     in your written fee agreement.
                   </p>
                 </Card>
@@ -364,7 +365,7 @@ const CostAndFees = () => {
             <div className="max-w-3xl mx-auto text-center">
               <h2 className="text-4xl font-display font-bold mb-6">Get a Clear Fee Estimate Today</h2>
               <p className="text-xl text-muted-foreground mb-8">
-                Schedule your free consultation to discuss your case and get transparent pricing. 
+                Schedule your free consultation to discuss your case and get transparent pricing.
                 No obligations, no hidden fees, no surprises.
               </p>
               <Link to="/contact">
@@ -379,7 +380,7 @@ const CostAndFees = () => {
           </div>
         </section>
       </main>
-      
+
       <Footer />
     </div>
   );

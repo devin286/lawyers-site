@@ -4,6 +4,7 @@ import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { Car, Scale, FileText, Phone } from "lucide-react";
 import { Link } from "react-router-dom";
+import { CONTACT_INFO } from "@/constants/contact";
 
 const PersonalInjury = () => {
   return (
@@ -126,6 +127,75 @@ const PersonalInjury = () => {
           </div>
         </section>
 
+        {/* Top 10 Things to Know Section */}
+        <div className="mb-16">
+          <h2 className="text-3xl font-display font-bold mb-8 text-center">
+            Top 10 Things to Know When You Get Injured
+          </h2>
+          <div className="grid md:grid-cols-2 gap-6">
+            <Card className="p-6 border-l-4 border-l-primary">
+              <h3 className="text-xl font-bold mb-3">1. Seek Immediate Medical Care</h3>
+              <p className="text-muted-foreground">
+                Whether it's the ER or your personal physician, you must receive care to document your injuries. Follow all prescribed treatments and keep receipts.
+              </p>
+            </Card>
+            <Card className="p-6 border-l-4 border-l-primary">
+              <h3 className="text-xl font-bold mb-3">2. Witness Statements & Reports</h3>
+              <p className="text-muted-foreground">
+                You must prove the other party is liable. Acquire witness statements and ensure police reports are accurate to preserve critical evidence.
+              </p>
+            </Card>
+            <Card className="p-6 border-l-4 border-l-primary">
+              <h3 className="text-xl font-bold mb-3">3. Pictures, Pictures & More Pictures</h3>
+              <p className="text-muted-foreground">
+                Photograph your vehicle, the accident scene, and your injuries. Visual evidence is worth thousands of dollars in value to your case.
+              </p>
+            </Card>
+            <Card className="p-6 border-l-4 border-l-accent">
+              <h3 className="text-xl font-bold mb-3 text-accent">4. Do Not Share Info With Insurance</h3>
+              <p className="text-muted-foreground">
+                <strong>Do not</strong> give a recorded statement or sign medical authorizations for the other party's insurance without an attorney. They are not on your side.
+              </p>
+            </Card>
+            <Card className="p-6 border-l-4 border-l-primary">
+              <h3 className="text-xl font-bold mb-3">5. Time to Bring a Lawsuit</h3>
+              <p className="text-muted-foreground">
+                In Tennessee, you have a strict <strong>one-year statute of limitations</strong> from the date of the accident to file a lawsuit. Don't wait.
+              </p>
+            </Card>
+            <Card className="p-6 border-l-4 border-l-primary">
+              <h3 className="text-xl font-bold mb-3">6. Keep a Daily Journal</h3>
+              <p className="text-muted-foreground">
+                Record your pain levels, physical limitations, and the impact on your daily life. Memories fade, but a journal preserves your story.
+              </p>
+            </Card>
+            <Card className="p-6 border-l-4 border-l-primary">
+              <h3 className="text-xl font-bold mb-3">7. Track Doctor's Visits</h3>
+              <p className="text-muted-foreground">
+                Keep a calendar of all appointments and mileage. You can be reimbursed for travel time and gas expenses related to your treatment.
+              </p>
+            </Card>
+            <Card className="p-6 border-l-4 border-l-primary">
+              <h3 className="text-xl font-bold mb-3">8. List Damaged Items</h3>
+              <p className="text-muted-foreground">
+                Don't overlook damaged personal items like cell phones, glasses, or clothes. You are entitled to compensation for these losses.
+              </p>
+            </Card>
+            <Card className="p-6 border-l-4 border-l-primary">
+              <h3 className="text-xl font-bold mb-3">9. Check Your Own Insurance</h3>
+              <p className="text-muted-foreground">
+                You may have Uninsured/Underinsured Motorist coverage or Medical Payments coverage that can help pay bills if the other driver is uninsured.
+              </p>
+            </Card>
+            <Card className="p-6 border-l-4 border-l-primary">
+              <h3 className="text-xl font-bold mb-3">10. Use Health Insurance</h3>
+              <p className="text-muted-foreground">
+                Use your health insurance for treatment. Your attorney will handle subrogation (repayment) later, often saving you money in the long run.
+              </p>
+            </Card>
+          </div>
+        </div>
+
         {/* CTA Section */}
         <section id="contact" className="py-24 bg-muted/30">
           <div className="container px-4 mx-auto max-w-4xl text-center">
@@ -141,7 +211,7 @@ const PersonalInjury = () => {
                 <Link to="/contact">Schedule Consultation</Link>
               </Button>
               <Button size="xl" variant="outline" asChild>
-                <a href="tel:+14235551234">(423) 555-1234</a>
+                <a href={`tel:${CONTACT_INFO.phone.replace(/\D/g, '')}`}>{CONTACT_INFO.phone}</a>
               </Button>
             </div>
           </div>

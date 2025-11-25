@@ -1,17 +1,18 @@
 import { Scale } from "lucide-react";
+import { CONTACT_INFO } from "@/constants/contact";
 
 export const Footer = () => {
   return (
     <footer className="bg-primary text-primary-foreground py-12">
       <div className="container px-4 mx-auto">
-        <div className="grid md:grid-cols-4 gap-8 mb-8">
-          <div className="md:col-span-2">
+        <div className="grid md:grid-cols-2 lg:grid-cols-5 gap-8 mb-8">
+          <div className="lg:col-span-2">
             <div className="flex items-center gap-2 mb-4">
               <Scale className="h-8 w-8 text-accent" />
-              <span className="text-2xl font-bold">Premier Law</span>
+              <span className="text-2xl font-bold">{CONTACT_INFO.brandName}</span>
             </div>
             <p className="text-primary-foreground/80 mb-4 max-w-md">
-              Trusted legal advocates serving Johnson City and surrounding areas for over 50 years. 
+              Trusted legal advocates serving Kingsport, Bristol, and surrounding areas for over 75 years combined.
               Your rights, our priority.
             </p>
           </div>
@@ -34,23 +35,34 @@ export const Footer = () => {
               <li><a href="/blog" className="hover:text-accent transition-colors">Blog</a></li>
               <li><a href="/success-stories" className="hover:text-accent transition-colors">Success Stories</a></li>
               <li><a href="/faq" className="hover:text-accent transition-colors">FAQ</a></li>
+              <li><a href="/bankruptcy-calculator" className="hover:text-accent transition-colors">Bankruptcy Calculator</a></li>
+              <li><a href="/disability-assessment" className="hover:text-accent transition-colors">SSDI Assessment</a></li>
             </ul>
           </div>
 
           <div>
-            <h3 className="font-semibold mb-4 text-lg">Tools</h3>
-            <ul className="space-y-2 text-primary-foreground/80">
-              <li><a href="/bankruptcy-calculator" className="hover:text-accent transition-colors">Bankruptcy Calculator</a></li>
-              <li><a href="/disability-assessment" className="hover:text-accent transition-colors">SSDI Assessment</a></li>
-              <li><a href="/injury-estimator" className="hover:text-accent transition-colors">Injury Estimator</a></li>
-            </ul>
+            <h3 className="font-semibold mb-4 text-lg">Contact Us</h3>
+            <div className="space-y-4 text-primary-foreground/80">
+              <div>
+                <p className="font-medium text-white">Kingsport</p>
+                <p className="text-sm">{CONTACT_INFO.locations.kingsport.address}</p>
+              </div>
+              <div>
+                <p className="font-medium text-white">Bristol</p>
+                <p className="text-sm">{CONTACT_INFO.locations.bristol.address}</p>
+              </div>
+              <div>
+                <p className="font-medium text-white">Phone</p>
+                <p className="text-sm">{CONTACT_INFO.phone}</p>
+              </div>
+            </div>
           </div>
         </div>
 
         <div className="border-t border-primary-foreground/20 pt-8">
           <div className="flex flex-col sm:flex-row justify-between items-center gap-4">
             <p className="text-primary-foreground/60 text-center sm:text-left">
-              © {new Date().getFullYear()} Premier Law Firm. All rights reserved.
+              © {new Date().getFullYear()} {CONTACT_INFO.brandName}. All rights reserved.
             </p>
             <div className="flex gap-4 text-sm text-primary-foreground/60">
               <a href="/privacy-policy" className="hover:text-accent transition-colors">Privacy Policy</a>

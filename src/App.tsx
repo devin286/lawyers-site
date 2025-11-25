@@ -25,10 +25,6 @@ import AutoAccidents from "./pages/AutoAccidents";
 import SlipAndFall from "./pages/SlipAndFall";
 import WorkplaceInjuries from "./pages/WorkplaceInjuries";
 import WrongfulDeath from "./pages/WrongfulDeath";
-import FamilyLaw from "./pages/FamilyLaw";
-import CriminalDefense from "./pages/CriminalDefense";
-import BusinessLaw from "./pages/BusinessLaw";
-import EstatePlanning from "./pages/EstatePlanning";
 import MedicalMalpractice from "./pages/MedicalMalpractice";
 import JohnsonCityBankruptcy from "./pages/locations/JohnsonCityBankruptcy";
 import BristolBankruptcy from "./pages/locations/BristolBankruptcy";
@@ -49,7 +45,7 @@ import TermsOfService from "./pages/TermsOfService";
 import Sitemap from "./pages/Sitemap";
 import OurProcess from "./pages/OurProcess";
 import CostAndFees from "./pages/CostAndFees";
-import { SupportChatbot } from "@/components/SupportChatbot";
+
 
 const queryClient = new QueryClient();
 
@@ -100,10 +96,7 @@ const App = () => (
             <Route path="/personal-injury/slip-and-fall" element={<SlipAndFall />} />
             <Route path="/personal-injury/workplace-injuries" element={<WorkplaceInjuries />} />
             <Route path="/personal-injury/wrongful-death" element={<WrongfulDeath />} />
-            <Route path="/family-law" element={<FamilyLaw />} />
-            <Route path="/criminal-defense" element={<CriminalDefense />} />
-            <Route path="/business-law" element={<BusinessLaw />} />
-            <Route path="/estate-planning" element={<EstatePlanning />} />
+
             <Route path="/medical-malpractice" element={<MedicalMalpractice />} />
             <Route path="/locations/johnson-city/bankruptcy" element={<JohnsonCityBankruptcy />} />
             <Route path="/locations/bristol/bankruptcy" element={<BristolBankruptcy />} />
@@ -126,7 +119,7 @@ const App = () => (
             <Route path="*" element={<NotFound />} />
           </Routes>
           {/* Global chat bubble */}
-          <SupportChatbot />
+          {/* Global chat bubble */}
         </TooltipProvider>
       </HelmetProvider>
     </BrowserRouter>

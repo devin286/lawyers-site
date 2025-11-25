@@ -31,21 +31,11 @@ const sitemapData = [
       { title: "Slip & Fall", url: "/personal-injury/slip-and-fall" },
       { title: "Workplace Injuries", url: "/personal-injury/workplace-injuries" },
       { title: "Wrongful Death", url: "/personal-injury/wrongful-death" },
-      { title: "Family Law", url: "/family-law" },
-      { title: "Criminal Defense", url: "/criminal-defense" },
-      { title: "Business Law", url: "/business-law" },
-      { title: "Estate Planning", url: "/estate-planning" },
+
       { title: "Medical Malpractice", url: "/medical-malpractice" },
     ]
   },
-  {
-    category: "Johnson City, TN",
-    links: [
-      { title: "Johnson City Bankruptcy Lawyer", url: "/locations/johnson-city/bankruptcy" },
-      { title: "Johnson City Disability Lawyer", url: "/locations/johnson-city/disability" },
-      { title: "Johnson City Personal Injury Lawyer", url: "/locations/johnson-city/personal-injury" },
-    ]
-  },
+
   {
     category: "Bristol, TN",
     links: [
@@ -119,7 +109,7 @@ const Sitemap = () => {
                     <ul className="space-y-3">
                       {section.links.map((link, linkIdx) => (
                         <li key={linkIdx}>
-                          <Link 
+                          <Link
                             to={link.url}
                             className="text-muted-foreground hover:text-accent transition-colors flex items-center gap-2"
                           >

@@ -3,6 +3,7 @@ import { Footer } from "@/components/Footer";
 import { Button } from "@/components/ui/button";
 import { Scale, Award, Users, Clock } from "lucide-react";
 import { Link } from "react-router-dom";
+import { CONTACT_INFO } from "@/constants/contact";
 
 const About = () => {
   return (
@@ -14,7 +15,7 @@ const About = () => {
           <div className="container px-4 mx-auto">
             <div className="max-w-4xl mx-auto text-center fade-in">
               <h1 className="text-5xl md:text-6xl font-display font-bold mb-6">
-                About Premier Law
+                About {CONTACT_INFO.brandName}
               </h1>
               <p className="text-xl text-muted-foreground leading-relaxed">
                 Serving the Tri-Cities with integrity, expertise, and unwavering dedication to justice
@@ -31,17 +32,17 @@ const About = () => {
                 <h2 className="text-4xl font-display font-bold mb-6">Our Story</h2>
                 <div className="prose prose-lg max-w-none">
                   <p className="text-muted-foreground leading-relaxed mb-4">
-                    Founded in 2010, Premier Law began with a simple mission: to provide exceptional legal representation 
-                    to individuals and families throughout Johnson City, Bristol, Kingsport, and the greater Tri-Cities area. 
+                    With over 75 years of combined experience, {CONTACT_INFO.brandName} began with a simple mission: to provide exceptional legal representation
+                    to individuals and families throughout Kingsport, Bristol, and the greater Tri-Cities area.
                     What started as a small practice has grown into one of the region's most trusted law firms.
                   </p>
                   <p className="text-muted-foreground leading-relaxed mb-4">
-                    Over the years, we've helped thousands of clients navigate complex legal challenges—from bankruptcy and 
-                    disability claims to personal injury cases. Our success is built on a foundation of personalized attention, 
+                    Over the years, we've helped thousands of clients navigate complex legal challenges—from bankruptcy and
+                    disability claims to personal injury cases. Our success is built on a foundation of personalized attention,
                     deep local knowledge, and a genuine commitment to our clients' well-being.
                   </p>
                   <p className="text-muted-foreground leading-relaxed">
-                    Today, our team of experienced attorneys continues to uphold the values that define us: integrity, 
+                    Today, our team of experienced attorneys continues to uphold the values that define us: integrity,
                     compassion, and relentless advocacy for those who need it most.
                   </p>
                 </div>
@@ -50,8 +51,8 @@ const About = () => {
               <div className="mb-16">
                 <h2 className="text-4xl font-display font-bold mb-6">Our Mission</h2>
                 <p className="text-xl text-muted-foreground leading-relaxed">
-                  To provide accessible, compassionate, and effective legal solutions with fast response times, 
-                  honest communication, and unwavering dedication to results that empower our clients 
+                  To provide accessible, compassionate, and effective legal solutions with fast response times,
+                  honest communication, and unwavering dedication to results that empower our clients
                   to overcome their challenges and move forward with confidence.
                 </p>
               </div>
@@ -63,7 +64,7 @@ const About = () => {
         <section className="py-24 bg-muted/30">
           <div className="container px-4 mx-auto">
             <div className="max-w-6xl mx-auto">
-              <h2 className="text-4xl font-display font-bold text-center mb-16">Why Choose Premier Law</h2>
+              <h2 className="text-4xl font-display font-bold text-center mb-16">Why Choose {CONTACT_INFO.brandName}</h2>
               <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
                 <div className="text-center">
                   <div className="inline-flex p-6 rounded-2xl bg-accent/10 mb-6">
@@ -71,7 +72,7 @@ const About = () => {
                   </div>
                   <h3 className="text-xl font-semibold mb-3">Deep Local Expertise</h3>
                   <p className="text-muted-foreground">
-                    15+ years serving the Tri-Cities. We know the courts, judges, and procedures—and we work efficiently.
+                    75+ years combined experience serving the Tri-Cities. We know the courts, judges, and procedures—and we work efficiently.
                   </p>
                 </div>
                 <div className="text-center">

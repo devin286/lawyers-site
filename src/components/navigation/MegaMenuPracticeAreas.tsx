@@ -20,24 +20,7 @@ const practiceAreas = [
     description: "SSDI & SSI claims assistance",
     link: "/disability",
   },
-  {
-    icon: Home,
-    title: "Family Law",
-    description: "Divorce, custody & support matters",
-    link: "/family-law",
-  },
-  {
-    icon: Heart,
-    title: "Estate Planning",
-    description: "Wills, trusts & probate services",
-    link: "/estate-planning",
-  },
-  {
-    icon: Gavel,
-    title: "Criminal Defense",
-    description: "Experienced legal representation",
-    link: "/criminal-defense",
-  },
+
 ];
 
 export const MegaMenuPracticeAreas = () => {
